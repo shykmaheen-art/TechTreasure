@@ -18,3 +18,9 @@
 - Proper spacing between sections.
 - Easy-to-read content for visitors.
 - A simple navigation bar to move between pages.
+
+## 4. Creative Theme
+
+Theme: Minimalist Apple Aesthetic
+
+The website uses a clean and modern design inspired by Apple's simple style. It focuses on easy navigation, clear text, a white background, and blue accents.
